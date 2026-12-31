@@ -6,6 +6,18 @@
 
 صاحب المهارة: المستقبل الرقمي، على GitHub باسم Abdaljaleel36.
 
+## معاينة
+
+إطارات من ريل عمّان الذي بنته هذه المهارة، باللوحة الزمردية والذهبية على ورق كريمي:
+
+<p align="center">
+  <img src="docs/frame-opener.jpg" width="270" alt="الافتتاحية">
+  <img src="docs/frame-theatre.jpg" width="270" alt="المسرح الروماني">
+  <img src="docs/frame-citadel.jpg" width="270" alt="القلعة">
+</p>
+
+[شاهد المقطع (62 ثانية، 540×960)](docs/preview.mp4) — الريل نفسه مبني بالكود، والصور من ويكيميديا كومنز برخصها المذكورة في اعتمادات كل تشغيل.
+
 ## التثبيت
 
 انسخ مجلد `collage-reel` إلى `~/.claude/skills/`، ثم:
@@ -102,6 +114,18 @@ python3 scripts/doctor.py
 A Claude Code skill that makes a 9:16 (1080×1920) reel in the style of the Amman reel: a newspaper-and-collage editing-studio frame, cut-outs assembling piece by piece, a warm grade and torn Arabic cards. You give one topic (a country, city, person or short historical subject); Claude fetches the text and licensed pictures and builds the reel. Everything is drawn by code (Python and ffmpeg). No video or image model is used.
 
 Author: المستقبل الرقمي, GitHub `Abdaljaleel36`.
+
+## Preview
+
+Frames from the Amman reel this skill built, in the emerald and gold palette on cream paper:
+
+<p align="center">
+  <img src="docs/frame-opener.jpg" width="270" alt="opener">
+  <img src="docs/frame-theatre.jpg" width="270" alt="Roman theatre">
+  <img src="docs/frame-citadel.jpg" width="270" alt="the Citadel">
+</p>
+
+[Watch the clip (62 s, 540x960)](docs/preview.mp4). The reel is drawn entirely by code; the pictures are Wikimedia Commons files under their own licences, credited per run.
 
 ## Install
 
