@@ -1,8 +1,8 @@
 # Contents
 
-**Total size: 2.02 MB** (52 files: `README.md`, `LICENSE`, `CONTENTS.md` and `collage-reel/`). Install by copying `collage-reel/`.
+**Total size: 5.5 MB** (60 files: `README.md`, `LICENSE`, `CONTENTS.md`, `docs/` and `collage-reel/`). Install by copying `collage-reel/`; the installable folder alone is 2.0 MB in 52 files, which is what the ZIP holds. Most of the rest is `docs/preview.mp4` (3.0 MB).
 
-No voice, music, clip, photo file or font is included. The PNG templates are drawn by the code.
+No voice, music, photo file or font is included in the skill itself. `docs/` carries only the page preview: three frames of the Amman example and a compressed clip of it. The PNG templates are drawn by the code.
 
 | File | What it does |
 | --- | --- |
