@@ -1,7 +1,6 @@
 ---
 name: collage-reel
-description: Collage Reel - from one topic (a country, city, person, or a short history or documentary subject) build a vertical 1080x1920 Arabic reel in a newspaper-and-collage editing-studio frame. The text is whichever the user asks for - a poem, documentary narration, or plain information - with every fact and quotation tied to a saved source and every picture licensed and credited; each run writes SOURCES and CREDITS files. Selectable colour palettes, same layout; it opens by asking three short questions, each with a
-suggestion (palette, footer text, sound). Music only by default; the user may add their own voice. Use when the user gives a topic and wants a "collage reel", "ريل كولاج", or a reel "like the Amman reel", with or without their own images, text or recordings. Renders from code with Python and ffmpeg; no video or image model.
+description: Collage Reel - from one topic (a country, city, person, or a short history or documentary subject) build a vertical 1080x1920 Arabic reel in a newspaper-and-collage editing-studio frame. The text is whichever the user asks for - a poem, documentary narration, or plain information - with every fact and quotation tied to a saved source and every picture licensed and credited; each run writes SOURCES and CREDITS files. Selectable colour palettes, same layout; it opens by asking three short questions, each with a suggestion (palette, footer text, sound). Music only by default; the user may add their own voice. Use when the user gives a topic and wants a "collage reel", "ريل كولاج", or a reel "like the Amman reel", with or without their own images, text or recordings. Renders from code with Python and ffmpeg; no video or image model.
 ---
 
 # Collage Reel
