@@ -6,7 +6,7 @@
 
 صاحب المهارة: المستقبل الرقمي، على GitHub باسم Abdaljaleel36.
 
-الإصدار 1.1، 31 ديسمبر 2026: لا سطر اعتمادات على الشاشة، والاعتماد يُلصق في وصف المنشور.
+الإصدار 1.2، 31 ديسمبر 2026: لا سطر اعتمادات على الشاشة، والاعتماد يُلصق في وصف المنشور؛ سؤال واحد عن الصوت بطريقين، وتعليق ElevenLabs يختار له Claude الصوت بحسب مزاج الريل؛ ويخرج النص كاملاً وملف SRT مع كل تشغيل.
 
 ## معاينة
 
@@ -151,7 +151,7 @@ A Claude Code skill that makes a 9:16 (1080×1920) reel in the style of the Amma
 
 Author: المستقبل الرقمي, GitHub `Abdaljaleel36`.
 
-Version 1.1, 31 December 2026: no attribution line on screen; the credits go in the post caption.
+Version 1.2, 31 December 2026: no attribution line on screen, the credits go in the post caption; one question about the sound with two paths, and Claude picks the ElevenLabs voice for the reel's mood; the narration text and an SRT come out with every run.
 
 ## Preview
 
