@@ -42,8 +42,8 @@ def tile_boxes():
     return [(bx0 + mx + c * (tw + mx), by0 + my + r * (th + my), tw, th) for r in range(3) for c in range(4)]
 
 
-def brand_band(im, brand, labels):
-    """Channel name, tagline and the credit line under the timeline."""
+def brand_band(im, brand):
+    """Channel name and tagline. Attribution is never drawn: it lives in out/CREDITS.txt."""
     d = ImageDraw.Draw(im)
     if brand.get("name"):
         ar(d, (W / 2, BRAND_Y), brand["name"], font("display", 74), rgba("deep"))
@@ -51,7 +51,6 @@ def brand_band(im, brand, labels):
         ar(d, (W / 2, BRAND_Y + 84), brand["tagline"], font("accent", 46), rgba("deep"))
         for dx in (-330, 330):
             im.alpha_composite(engine.rosette(26, "accent"), (int(W / 2 + dx - 13), int(BRAND_Y + 72)))
-    ar(d, (W / 2, BRAND_Y + 146), labels["credit_line"], font("ui", 20), rgba("ink", 230))
 
 
 def build(tiles_art, board_labels, brand, labels):
@@ -92,7 +91,7 @@ def build(tiles_art, board_labels, brand, labels):
         d.polygon([(cx, AFTER_Y - 9), (cx + 9, AFTER_Y), (cx, AFTER_Y + 9), (cx - 9, AFTER_Y)], fill=rgba("accent"))
     d.rounded_rectangle((PREV[0] - 8, PREV[1] - 8, PREV[2] + 8, PREV[3] + 8), radius=30, fill=rgba("ink"))
     d.rounded_rectangle(TL, radius=22, fill=(22, 22, 26, 255))
-    brand_band(im, brand, labels)
+    brand_band(im, brand)
     for x, y, colour, ang in [(70, H - 150, "deep3", 30), (W - 70, H - 150, "accent", -30)]:
         rb = ribbon(620, 52, colour, ang)
         engine.blend(im, rb, x - rb.width / 2, y - rb.height / 2)

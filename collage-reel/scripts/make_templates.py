@@ -22,7 +22,7 @@ def main():
     band = engine.paper_texture(common.W, 240, 1).convert("RGBA")
     full = Image.new("RGBA", (common.W, common.H), (0, 0, 0, 0))
     full.paste(band, (0, chrome.BRAND_Y - 60))
-    chrome.brand_band(full, brand, theme["labels"])
+    chrome.brand_band(full, brand)
     full.crop((0, chrome.BRAND_Y - 60, common.W, chrome.BRAND_Y + 180)).convert("RGB").save(
         os.path.join(out, "brand-band.png"), optimize=True)
     engine.sadu_band(1040, 80, c1="accent").save(os.path.join(out, "strip-sadu_red.png"), optimize=True)

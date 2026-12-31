@@ -6,6 +6,8 @@
 
 صاحب المهارة: المستقبل الرقمي، على GitHub باسم Abdaljaleel36.
 
+الإصدار 1.1، 31 ديسمبر 2026: لا سطر اعتمادات على الشاشة، والاعتماد يُلصق في وصف المنشور.
+
 ## معاينة
 
 إطارات من ريل عمّان الذي بنته هذه المهارة، باللوحة الزمردية والذهبية على ورق كريمي:
@@ -90,12 +92,15 @@ python3 scripts/doctor.py
 
 كل تشغيل يكتب `out/CREDITS.txt` (ما ظهر فعلاً، مع نصّ جاهز لوصف المنشور) و `out/SOURCES.txt`، مع نسخ مؤرّخة.
 
+لا يُكتب أي سطر اعتمادات على الشاشة: الإطار يحمل اسم الصفحة وسطرها التعريفي فقط. الاعتماد يتم بالسطر الجاهز في `out/CREDITS.txt`، يُلصق كما هو في وصف المنشور، وفيه صاحب كل صورة ورخصتها والموسيقى و ShareAlike إن وُجد.
+
 ## ما ترفضه المهارة
 
 - رخص NC و ND، وأي صورة بلا صاحب أو رخصة أو مصدر، أو لم يُنظر إليها ويُسجَّل قبولها.
 - قصيدة غير ثابتة في الملك العام، إلا بإذن يذكره المستخدم.
 - اقتباساً ليس في مصدره، أو بيتاً غُيّر، أو بطاقة فيها كلمات ليست في النص.
 - الصوت الاصطناعي أو المقلَّد. الصوت صوتك، أو لا صوت.
+- لا تسجيل لصوت بشري: الملف يخرج بلا كلام، ومعه موسيقى مركّبة فقط. التعليق الصوتي يُضاف بعدها خارج المهارة.
 - النشر دون موافقتك.
 
 ## ما لا تفعله
@@ -129,6 +134,8 @@ python3 scripts/doctor.py
 A Claude Code skill that makes a 9:16 (1080×1920) reel in the style of the Amman reel: a newspaper-and-collage editing-studio frame, cut-outs assembling piece by piece, a warm grade and torn Arabic cards. You give one topic (a country, city, person or short historical subject); Claude fetches the text and licensed pictures and builds the reel. Everything is drawn by code (Python and ffmpeg). No video or image model is used.
 
 Author: المستقبل الرقمي, GitHub `Abdaljaleel36`.
+
+Version 1.1, 31 December 2026: no attribution line on screen; the credits go in the post caption.
 
 ## Preview
 
@@ -200,12 +207,15 @@ Subject from Wikidata, background from Wikipedia, verse from Arabic Wikisource, 
 
 Each run writes `out/CREDITS.txt` (what is actually shown, with a caption block) and `out/SOURCES.txt`, plus dated copies.
 
+Nothing on screen carries attribution: the frame shows the page name and tagline only. The caption block in `out/CREDITS.txt` is what satisfies CC BY, and it is pasted into the post as it stands, naming each photographer, licence, the music, and ShareAlike when it applies.
+
 ## What it refuses
 
 - NC and ND licences; a picture without author, licence and source, or without a recorded `keep` verdict.
 - A poem not established as public domain, unless you state you have permission.
 - A quote missing from its source, altered verse, a card with words the text does not have.
 - Synthetic or imitated voice. The voice is yours, or there is none.
+- No spoken narration at all: the file comes out with no speech, only the synthesised bed. A voiceover is added afterwards, outside the skill.
 - Publishing without your OK.
 
 ## What it does NOT do

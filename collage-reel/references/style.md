@@ -11,7 +11,7 @@ inspired the frame; the layout numbers are the ones in `scripts/chrome.py`.
 | Label | y 664 | «بعد التحريك» |
 | Preview window | x 20-1060, y 690-1360 | everything that changes |
 | Timeline | x 120-960, y 1396-1600 | writing, scenes, voice, music, playhead |
-| Channel band | from y 1698 | page name, tagline, credit line |
+| Channel band | from y 1698 | page name and tagline only — never attribution; that goes in `out/CREDITS.txt` |
 
 The frame never moves and is never cut.
 

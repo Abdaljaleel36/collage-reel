@@ -20,7 +20,7 @@ matching research step.
    correct, shorten inside a line or complete it. A paraphrase is never shown as the verse.
 4. **A quotation («…») is word for word** in the recorded source quote.
 5. **A picture is the documented subject**: its source page identifies it, and author, licence
-   and source are recorded for it. Never place one so that it seems to show something it does
+   and source are recorded for it, in CREDITS, never drawn on the reel. Never place one so that it seems to show something it does
    not (a mosque under a line naming an excavation site).
 6. **Never invent or generate** a picture, a line of poetry, a fact, a name, an author or a licence.
 7. **What cannot be verified is flagged, never presented as fact**: listed as `UNVERIFIED` in
@@ -33,6 +33,9 @@ matching research step.
 
 ## Other rules
 - No synthetic or imitated voice. Do not call any text-to-speech. Voice is the user's, or absent.
+- **No attribution on screen.** The frame carries the page name and tagline only. Every run writes a
+  caption block in `out/CREDITS.txt` (each picture's author and licence, the music, ShareAlike when it
+  applies); the user pastes that block into the post caption. That line is what satisfies CC BY.
 - A picture enters the reel only after you have looked at it and recorded a `keep` verdict.
 - A poem is shown as that poet's words, not as a statement of fact.
 - Publish nothing without the user's OK.
@@ -187,14 +190,21 @@ from top to bottom, then extract frames from the video and look at them.
 ### 8. Report
 Path and duration; kind of text and its sources; the palette; how many pictures, under which
 licences; what you erased; **every unverified line, first and plainly**. You cannot hear audio: say it was checked by level only.
-Give the user the caption block from `out/CREDITS.txt`, and mention ShareAlike if it appears.
+Hand over the caption block from `out/CREDITS.txt` as text ready to paste into the post. It is the
+only place the photographers and licences are named, since nothing on screen names them. Mention
+ShareAlike if it appears. Say plainly that the file carries no voiceover.
 
-## Voice and music (both optional)
-Without a voice the reel is music only; lines are timed by length (`lines[].seconds` overrides).
+## Sound: what the skill makes and what it does not
+The skill never makes a voice. There is no text-to-speech and no imitation; the words live on
+screen, and with no recordings the reel carries only the synthesised instrumental bed.
+**A voiceover is added afterwards, outside the skill.** In this channel Instinct records the
+narration and the bed: hand over the finished `out/reel.mp4` with the lines and their timings, and
+say in the report that the file has no speech, so nobody waits for audio that is not coming.
+
 To add the user's own recordings: put them in `$P/voice`, set `lines[].voice`, delete every
 `lines[].at`, `duration` and `scenes`, then repeat steps 5-7.
 A user's track goes in `music.file` with `music.author` and `music.license`. Otherwise a bed is
-synthesised.
+synthesised. Lines are timed by length when there is no voice (`lines[].seconds` overrides).
 
 ## Repeating a run
 Everything fetched is kept in `$P/research` (answers, files, hashes, verdicts, text source), so
