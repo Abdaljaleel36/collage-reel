@@ -6,7 +6,7 @@ No voice, music, clip, photo file or font is included. The PNG templates are dra
 
 | File | What it does |
 | --- | --- |
-| `README.md` | Arabic then English: install, accuracy rules, palettes, what is fetched, credits and sources, refusals, what was tested |
+| `README.md` | Arabic then English: install (Claude Code and the Claude app, with the allowed sites), accuracy rules, palettes, what is fetched, credits and sources, refusals, what was tested |
 | `LICENSE` | MIT licence for the package |
 | `CONTENTS.md` | this list |
 | `collage-reel/LICENSE` | same licence, so it travels with the installed skill folder |

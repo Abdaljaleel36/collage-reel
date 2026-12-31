@@ -37,6 +37,21 @@ python3 scripts/doctor.py
 
 ثم قل لـ Claude Code مثلاً: «ريل كولاج عن عمّان».
 
+## التثبيت في تطبيق Claude (جوال أو متصفح)
+
+المهارة تعمل في تطبيق Claude كما تعمل في Claude Code.
+
+1. اضغط مجلد `collage-reel` في ملف ZIP، بحيث يكون المجلد نفسه في أعلى الأرشيف لا الملفات وحدها.
+2. من claude.ai: **Customize ← Skills ← ‎+‎ ← Upload a skill**، وارفع الملف. إن كان الشريط الجانبي يعرض **Plugins** فالطريق **Plugins ← Add ← Upload plugin**.
+3. قبل الرفع شغّل **Settings ← Capabilities ← Create and edit files** (في الواجهة الجديدة «Code execution and file creation»)، ومعه **Use the internet while making files**، لأن المهارة تجلب الخطوط والنص والصور.
+4. **الخطط المدفوعة (Pro وما فوق):** أضف المواقع الخمسة من **Settings ← Capabilities ← Allowed websites ← Manage**، وإلا توقّف جلب النص والصور:
+   `wikidata.org` · `ar.wikipedia.org` · `ar.wikisource.org` · `commons.wikimedia.org` · `upload.wikimedia.org`
+
+   الحقل يقبل النطاق وحده، دون `https://` ودون مسار. الأول للتحقّق من الموضوع، والثاني للنص، والثالث للشعر، والرابع لصفحات الصور ورخصها، والخامس لملفات الصور نفسها.
+5. **الخطة المجانية:** لا توجد قائمة مواقع مسموحة تُعدَّل، فالطريق أن تلصق في المحادثة الصور والنص أو المصادر التي تريد العمل منها، وتبني المهارة من المرفقات وحدها دون أي إعداد. الجودة تعتمد على ما تلصقه.
+6. بعد التثبيت اكتب «/» واختر `collage-reel`، أو قل «اعمل لي ريل كولاج عن …». في أول تشغيل اطلب «شغّل doctor» ليتأكد من ffmpeg والمكتبات.
+
+
 ## ما يجب تثبيته
 
 | المطلوب | التفاصيل |
@@ -130,6 +145,20 @@ Frames from the Amman reel this skill built, in the emerald and gold palette on 
 ## Install
 
 Copy the `collage-reel` folder to `~/.claude/skills/` and run the four commands above (in a virtual environment if pip refuses a system install). Then ask, for example: "make a collage reel about Amman".
+
+## Install in the Claude app (phone or browser)
+
+The skill runs in the Claude app as well as in Claude Code.
+
+1. Zip the `collage-reel` folder so the folder itself is at the top of the archive, not the files on their own.
+2. On claude.ai: **Customize → Skills → + → Upload a skill** and upload the ZIP. If the sidebar shows **Plugins**, use **Plugins → Add → Upload plugin**.
+3. First turn on **Settings → Capabilities → Create and edit files** (in the newer layout "Code execution and file creation"), and with it **Use the internet while making files**, because the skill fetches fonts, text and pictures.
+4. **Paid plans (Pro and above):** add the five sites under **Settings → Capabilities → Allowed websites → Manage**, or fetching text and pictures stops:
+   `wikidata.org` · `ar.wikipedia.org` · `ar.wikisource.org` · `commons.wikimedia.org` · `upload.wikimedia.org`
+
+   The field takes the domain alone, with no `https://` and no path. The first resolves the subject, the second gives the text, the third the poetry, the fourth the picture pages and their licences, the fifth the picture files themselves.
+5. **Free plan:** there is no allowed-sites list to edit, so paste the pictures and the text or sources you want into the chat, and the skill builds from those attachments alone with no setting. Quality depends on what you paste.
+6. After installing, type "/" and pick `collage-reel`, or just say "make a collage reel about …". On the first run, ask it to run doctor to confirm ffmpeg and the packages.
 
 ## You need
 

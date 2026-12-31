@@ -47,6 +47,9 @@ python3 -m pip install -r $SKILL/requirements.txt
 python3 $SKILL/scripts/fetch_fonts.py        # three OFL fonts
 python3 $SKILL/scripts/doctor.py             # must show no MISSING
 ```
+
+In the Claude app (not Claude Code), see README "Install in the Claude app": five source
+domains must be allowed under Settings, or the user pastes the pictures and sources into the chat.
 For each reel: `python3 $SKILL/scripts/new_project.py $P`.
 Do not ask a list of questions first. Ask only for what blocks you (for example, which meaning of
 an ambiguous name). Page name, voice and music are optional: use them if the user gave them.
