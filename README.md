@@ -53,11 +53,19 @@ python3 scripts/doctor.py
 5. **الخطة المجانية:** لا توجد قائمة مواقع مسموحة تُعدَّل، فالطريق أن تلصق في المحادثة الصور والنص أو المصادر التي تريد العمل منها، وتبني المهارة من المرفقات وحدها دون أي إعداد. الجودة تعتمد على ما تلصقه.
 6. بعد التثبيت اكتب «/» واختر `collage-reel`، أو قل «اعمل لي ريل كولاج عن …». في أول تشغيل اطلب «شغّل doctor» ليتأكد من ffmpeg والمكتبات.
 
-### الصوت: الفيديو يخرج بلا كلام
+### الصوت: سؤال واحد، وطريقان
 
-المهارة لا تصنع صوتاً بشرياً: لا تحويل نصّ إلى كلام، ولا تقليد صوت. الريل يخرج بلا تعليق صوتي، ومعه موسيقى مركّبة فقط، والكلمات على الشاشة.
+المهارة لا تختلق صوتاً من العدم، ولا تقلّد صوت إنسان حقيقي. الكلمات على الشاشة، والصوت إمّا تسجيلك أنت، وإمّا تعليق تولّده المهارة عبر ElevenLabs بصوت جاهز من المكتبة.
 
-الصوت صوتك أنت: سجّل التعليق وأضفه، أو وصّل ElevenLabs في حسابك ليُولَّد التعليق ويُركَّب على الملف. وإن لم يكن أيٌّ منهما، أرسل الملف إلى من يسجّل التعليق ليضيفه بعدها. لا تنتظر صوتاً في الملف من نفسه.
+عند خطوة الصوت تسألك مرة واحدة: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
+
+**الطريق الأول: عندك تعليق جاهز.** ضع الملفات في مجلد `voice` وأخبر المهارة، فتركّبها على السطور وتعيد ضبط التوقيت على طول الصوت.
+
+**الطريق الثاني: تربط ElevenLabs.** أنشئ حساباً مجانياً على elevenlabs.io، ثم اربط موصل ElevenLabs في Claude مرة واحدة. بعدها تختار المهارة الصوت الجاهز المناسب لمزاج الريل (راوٍ هادئ للوثائقي، أدفأ للشعر، أخفّ لريل مدينة حيوي)، تولّد سطراً سطراً، وتركّب الصوت على الصورة، ويُذكر اسم الصوت في تقرير التشغيل وفي ملف الاعتمادات. التوليد يستهلك رصيد ElevenLabs، وحسابك المجاني يكفي عدة ريلز شهرياً.
+
+وإن لم يكن أيٌّ من الطريقين، يخرج الريل صامتاً بموسيقى فقط، ويُقال ذلك صراحة.
+
+الخطوات كاملة في [دليل الاستخدام](docs/guide.md).
 
 
 ## ما يجب تثبيته
@@ -97,6 +105,8 @@ python3 scripts/doctor.py
 ## الاعتمادات والمصادر
 
 كل تشغيل يكتب `out/CREDITS.txt` (ما ظهر فعلاً، مع نصّ جاهز لوصف المنشور) و `out/SOURCES.txt`، مع نسخ مؤرّخة.
+
+ويخرج معه النص كاملاً في `out/NARRATION.txt` جاهزاً للنسخ، و`out/NARRATION.srt` بتوقيت كل سطر.
 
 لا يُكتب أي سطر اعتمادات على الشاشة: الإطار يحمل اسم الصفحة وسطرها التعريفي فقط. الاعتماد يتم بالسطر الجاهز في `out/CREDITS.txt`، يُلصق كما هو في وصف المنشور، وفيه صاحب كل صورة ورخصتها والموسيقى و ShareAlike إن وُجد.
 
@@ -173,11 +183,19 @@ The skill runs in the Claude app as well as in Claude Code.
 5. **Free plan:** there is no allowed-sites list to edit, so paste the pictures and the text or sources you want into the chat, and the skill builds from those attachments alone with no setting. Quality depends on what you paste.
 6. After installing, type "/" and pick `collage-reel`, or just say "make a collage reel about …". On the first run, ask it to run doctor to confirm ffmpeg and the packages.
 
-### Sound: the video comes out silent
+### Sound: one question, two paths
 
-The skill makes no human voice: no text-to-speech, no imitation. The reel comes out with no voiceover, carrying only the synthesised bed, with the words on screen.
+The skill never invents a voice from nothing, and never imitates a real person. The words are on screen; the sound is either your own recording, or narration the skill generates through ElevenLabs with a stock voice.
 
-The voice is yours to add: record the narration and put it in, or connect ElevenLabs to your account so the narration is generated and mixed in. If neither, send the file to whoever records the voiceover and they add it afterwards. Do not expect speech inside the file.
+At the audio step it asks you once: "do you have a ready recording, or do you want to connect ElevenLabs?"
+
+**Path one: you have a recording.** Put the files in the `voice` folder and tell the skill; it places them on the lines and re-times the reel to the real audio.
+
+**Path two: connect ElevenLabs.** Make a free account at elevenlabs.io, then connect the ElevenLabs connector in Claude once. After that the skill picks the stock voice that fits the reel's mood (a calm narrator for a documentary, a warmer one for poetry, a lighter one for a lively city reel), generates the lines one by one, mixes the narration in, and names the voice in the run report and in the credits file. Generation spends ElevenLabs credits; a free account covers several reels a month.
+
+With neither, the reel goes out silent with the bed only, and the skill says so plainly.
+
+The full steps are in the [user guide](docs/guide.md).
 
 ## You need
 
@@ -218,6 +236,8 @@ Subject from Wikidata, background from Wikipedia, verse from Arabic Wikisource, 
 ## Credits and sources
 
 Each run writes `out/CREDITS.txt` (what is actually shown, with a caption block) and `out/SOURCES.txt`, plus dated copies.
+
+Beside them come the narration as `out/NARRATION.txt`, ready to copy, and `out/NARRATION.srt` with each line's timings.
 
 Nothing on screen carries attribution: the frame shows the page name and tagline only. The caption block in `out/CREDITS.txt` is what satisfies CC BY, and it is pasted into the post as it stands, naming each photographer, licence, the music, and ShareAlike when it applies.
 

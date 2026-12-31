@@ -24,6 +24,7 @@ def main():
     step("check.py")
     step("credits.py")
     step("sources.py")
+    step("export_text.py")
     step("audio.py", "voice")
     step("score.py")
     step("render.py", "video")

@@ -182,29 +182,50 @@ python3 $SKILL/scripts/render.py $P stills 2.0 9.5   # work/stills/
 ```bash
 python3 $SKILL/scripts/build.py $P
 ```
-Writes `out/reel.mp4`, `out/CREDITS.txt` and `out/SOURCES.txt` (dated copies in `out/credits/` and
-`out/sources/`). The build stops on a quote missing from its source, changed verse, a card with
+Writes `out/reel.mp4`, `out/CREDITS.txt`, `out/SOURCES.txt` (dated copies in `out/credits/` and
+`out/sources/`), and the narration twice: `out/NARRATION.txt`, the lines as plain text with no
+header so the user can copy and reuse them, and `out/NARRATION.srt`, one subtitle per line with its
+real timings. The build stops on a quote missing from its source, changed verse, a card with
 words the text does not have, or a picture without author, licence and source. Read SOURCES.txt
 from top to bottom, then extract frames from the video and look at them.
 
 ### 8. Report
 Path and duration; kind of text and its sources; the palette; how many pictures, under which
 licences; what you erased; **every unverified line, first and plainly**. You cannot hear audio: say it was checked by level only.
-Hand over the caption block from `out/CREDITS.txt` as text ready to paste into the post. It is the
+Hand over the caption block from `out/CREDITS.txt`, plus `out/NARRATION.txt` and `out/NARRATION.srt`. It is the
 only place the photographers and licences are named, since nothing on screen names them. Mention
-ShareAlike if it appears. Say plainly that the file carries no voiceover.
+ShareAlike if it appears. Name the voice that speaks the reel, or say plainly that the file carries
+no voiceover and why.
 
-## Sound: what the skill makes and what it does not
-The skill never makes a voice. There is no text-to-speech and no imitation; the words live on
-screen, and with no recordings the reel carries only the synthesised instrumental bed.
-**A voiceover is added afterwards, outside the skill.** In this channel Instinct records the
-narration and the bed: hand over the finished `out/reel.mp4` with the lines and their timings, and
-say in the report that the file has no speech, so nobody waits for audio that is not coming.
+## Sound: ask once, then take one of two paths
+The skill never invents a voice out of nothing, and never imitates a real person. The words are on
+screen; the sound is either the user's own recording, or narration the skill generates through
+ElevenLabs with a stock voice.
 
-To add the user's own recordings: put them in `$P/voice`, set `lines[].voice`, delete every
-`lines[].at`, `duration` and `scenes`, then repeat steps 5-7.
-A user's track goes in `music.file` with `music.author` and `music.license`. Otherwise a bed is
-synthesised. Lines are timed by length when there is no voice (`lines[].seconds` overrides).
+At the audio step ask one short question, once: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
+
+**Path 1, they have a recording.** Put the files in `$P/voice`, set `lines[].voice`, delete every
+`lines[].at`, `duration` and `scenes`, then repeat steps 5-7. Their own track goes in `music.file`
+with `music.author` and `music.license`.
+
+**Path 2, ElevenLabs is connected to the chat.** Then you make the narration yourself:
+1. List the voices the connector offers and choose the free stock voice that fits this reel's mood:
+   a calm documentary narrator for a historical or elegiac subject, a warmer and slower voice for
+   poetry, a brighter and faster one for a lively city reel. Pick by the mood of the lines, not by
+   name alone, and say in one line why that voice fits.
+2. Generate one clip per line, the line's own words, nothing added. Save each clip into `$P/voice/`
+   and set `lines[].voice` to it.
+3. Write the choice into `reel.json` so the build records it:
+   `"voice": {"name": "<voice name>", "id": "<voice_id>", "provider": "ElevenLabs"}`.
+4. Delete every `lines[].at`, `duration` and `scenes`, then repeat steps 5-7: the timings now come
+   from the real audio, so the picture follows the voice.
+5. In the report, name the voice you chose and why. `out/CREDITS.txt` carries it too.
+Generation spends the user's ElevenLabs credits. Price it first when the tool offers an estimate,
+and never generate a second time to retry a clip the user did not ask to redo.
+
+**Neither path:** the reel goes out silent, carrying only the synthesised bed. Say that plainly in
+the report, and hand over the file with the lines and their timings so a voice can be added later.
+Lines are timed by length when there is no voice (`lines.seconds` overrides).
 
 ## Repeating a run
 Everything fetched is kept in `$P/research` (answers, files, hashes, verdicts, text source), so

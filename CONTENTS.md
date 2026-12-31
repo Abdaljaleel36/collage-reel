@@ -6,6 +6,7 @@ No voice, music, clip, photo file or font is included. The PNG templates are dra
 
 | File | What it does |
 | --- | --- |
+| `docs/guide.md` | the user guide: install, allowed sites, the sound question and both paths, outputs, troubleshooting |
 | `README.md` | Arabic then English: install (Claude Code and the Claude app, with the allowed sites), the silent-video and voiceover note, accuracy rules, palettes, what is fetched, credits and sources, refusals, what was tested |
 | `LICENSE` | MIT licence for the package |
 | `CONTENTS.md` | this list |
@@ -24,6 +25,7 @@ No voice, music, clip, photo file or font is included. The PNG templates are dra
 | `collage-reel/scripts/audio.py` | places voice lines, takes your music, mixes and ducks to -16 LUFS |
 | `collage-reel/scripts/score.py` | synthesises a music bed timed to the reel |
 | `collage-reel/scripts/credits.py` | writes the per-run CREDITS file for what is actually shown |
+| `collage-reel/scripts/export_text.py` | writes out/NARRATION.txt (plain text) and out/NARRATION.srt (per-line timings) |
 | `collage-reel/scripts/build.py` | runs cut, check, credits, sources, audio and render to out/reel.mp4 |
 | `collage-reel/scripts/new_project.py` | creates an empty project folder |
 | `collage-reel/scripts/doctor.py` | checks that dependencies and fonts are present |

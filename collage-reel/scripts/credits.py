@@ -33,6 +33,12 @@ def write(p):
         out += ["", "Music: %s - %s" % (music.get("author"), music.get("license"))]
     else:
         out += ["", "Music: synthesised by score.py"]
+    voice = reel.get("voice") or {}
+    if voice.get("name"):
+        who = voice["name"] + (" (%s)" % voice["provider"] if voice.get("provider") else "")
+        if voice.get("id"):
+            who += " " + voice["id"]
+        out += ["", "Voice: " + who]
     out += ["", "Pictures were cropped, cut out, recoloured and composed.", "", "Caption block:",
             "الصور: " + "؛ ".join(short)]
     if any("BY-SA" in s.upper() for s in short):
