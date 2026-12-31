@@ -1,0 +1,16 @@
+{
+  "fonts": {
+    "display": {"file": "Lalezar-Regular.ttf"},
+    "accent": {"file": "ArefRuqaa-Bold.ttf"},
+    "ui": {"file": "Alexandria.ttf", "weight": "Bold"}
+  },
+  "labels": {
+    "board": "لوحة المشاهد",
+    "after": "بعد التحريك",
+    "tracks": ["الكتابة", "المشاهد", "التعليق", "الموسيقى"],
+    "text_clip": "نص",
+    "empty_tile": "لم يُحرَّك",
+    "unverified": "غير موثّق",
+    "credit_line": "الصور: أسماء أصحابها ورخصها في ملف الاعتمادات"
+  }
+}

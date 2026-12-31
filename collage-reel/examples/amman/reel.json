@@ -1,0 +1,2720 @@
+{
+ "topic": "عمّان",
+ "mode": "narration",
+ "palette": "teal-studio",
+ "brand": {
+  "name": "المستقبل الرقمي",
+  "tagline": "عمّان، مدينةٌ من حجرٍ أبيض"
+ },
+ "duration": 64.27,
+ "music": {
+  "file": "",
+  "author": "",
+  "license": ""
+ },
+ "board": [
+  "الافتتاحية",
+  "ربّة عمّون",
+  "عين غزال",
+  "فيلادلفيا",
+  "المسرح",
+  "القلعة",
+  "الحجر الأبيض",
+  "الجبال",
+  "النهار",
+  "الذكرى",
+  "١٩٢١",
+  "الختام"
+ ],
+ "lines": [
+  {
+   "text": "على سبعةِ جبالٍ استيقظت مدينة، ناداها الأوّلون: ربّةَ عمّون.",
+   "cards": [
+    "عمّان",
+    "مدينةٌ من حجرٍ أبيض",
+    "ربّة عمّون"
+   ],
+   "at": 1.95,
+   "duration": 7.88,
+   "sources": [
+    {
+     "id": "s01",
+     "quote": "It was initially built on seven hills, but now spans over 19 hills combining 22 areas, which are administered by the Greater Amman Municipality."
+    },
+    {
+     "id": "s01",
+     "quote": "The ancient city developed as the capital of the Ammonite Kingdom under the name Rabbath Ammon, before becoming known as Philadelphia during the Hellenistic, Nabataean, and Roman periods."
+    }
+   ]
+  },
+  {
+   "text": "وقبلها بآلافِ السنين، في عين غزال، عجن الإنسانُ الجصَّ، فصاغ من أقدمِ وجوهِ البشر.",
+   "cards": [
+    "عين غزال"
+   ],
+   "at": 12.28,
+   "duration": 10.52,
+   "sources": [
+    {
+     "id": "s01",
+     "quote": "Settlement in Amman dates to at least the 8th millennium BC at 'Ain Ghazal, home to the world's oldest human statues."
+    },
+    {
+     "id": "s01",
+     "quote": "These statues are human figures made with white plaster, with painted eyes."
+    }
+   ]
+  },
+  {
+   "text": "ثم لبست اسمَ فيلادلفيا، وفتح الجبلُ صدرَه لمسرحٍ: ستةُ آلافِ مقعدٍ تنام في ظلِّه.",
+   "cards": [
+    "فيلادلفيا",
+    "ستة آلاف مقعد"
+   ],
+   "at": 23.4,
+   "duration": 8.92,
+   "sources": [
+    {
+     "id": "s01",
+     "quote": "The ancient city developed as the capital of the Ammonite Kingdom under the name Rabbath Ammon, before becoming known as Philadelphia during the Hellenistic, Nabataean, and Roman periods."
+    },
+    {
+     "id": "s02",
+     "quote": "The large and steeply raked structure could seat about 6,000 people: built into the hillside, it was oriented north to keep the sun out of the eyes of the spectators."
+    }
+   ]
+  },
+  {
+   "text": "وعلى القلعة، أعمدةُ هرقلَ تروي حكايةَ القرون، وقصرٌ أمويٌّ يحرسُ الذاكرة.",
+   "cards": [
+    "القلعة",
+    "١٩٢١"
+   ],
+   "at": 32.92,
+   "duration": 9.24,
+   "sources": [
+    {
+     "id": "s03",
+     "quote": "The major remains at the site are the Temple of Hercules, a Byzantine church, and the Umayyad Palace."
+    }
+   ]
+  },
+  {
+   "text": "وفي عامِ ١٩٢١ صارت عاصمة، فضاقت بها السبعة، وامتدّت إلى أكثرَ من تسعةَ عشرَ جبلاً.",
+   "cards": [],
+   "at": 42.76,
+   "duration": 11.96,
+   "sources": [
+    {
+     "id": "s01",
+     "quote": "In 1921, the Hashemite emir and later king Abdullah I designated Amman as the capital of the newly created state, the Emirate of Transjordan, which became the Hashemite Kingdom of Jordan in 1950."
+    },
+    {
+     "id": "s01",
+     "quote": "It was initially built on seven hills, but now spans over 19 hills combining 22 areas, which are administered by the Greater Amman Municipality."
+    }
+   ]
+  },
+  {
+   "text": "مدينةٌ من حجرٍ أبيض، تتسلّق جبالَها كلَّ صباح... اسمُها عمّان.",
+   "cards": [],
+   "at": 55.32,
+   "duration": 9.0,
+   "sources": [
+    {
+     "id": "s01",
+     "quote": "The buildings are covered with thick white or beige limestone or sandstone."
+    },
+    {
+     "id": "s01",
+     "quote": "It was initially built on seven hills, but now spans over 19 hills combining 22 areas, which are administered by the Greater Amman Municipality."
+    }
+   ]
+  }
+ ],
+ "images": {
+  "t1": {
+   "commons": "File:Roman Theatre in Amman 0188.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Roman_Theatre_in_Amman_0188.jpg",
+   "erase": [
+    [
+     0.354,
+     0.609,
+     0.377,
+     0.643
+    ],
+    [
+     0.242,
+     0.188,
+     0.255,
+     0.21
+    ],
+    [
+     0.709,
+     0.668,
+     0.718,
+     0.696
+    ],
+    [
+     0.658,
+     0.596,
+     0.671,
+     0.624
+    ],
+    [
+     0.836,
+     0.526,
+     0.846,
+     0.557
+    ],
+    [
+     0.879,
+     0.487,
+     0.886,
+     0.513
+    ],
+    [
+     0.489,
+     0.383,
+     0.494,
+     0.401
+    ]
+   ]
+  },
+  "t2": {
+   "commons": "File:Roman theater of Amman 01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Roman_theater_of_Amman_01.jpg"
+  },
+  "t3": {
+   "commons": "File:Left side of the Roman Theatre in Amman.jpg",
+   "author": "Medullaoblongata Projekt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Left_side_of_the_Roman_Theatre_in_Amman.jpg",
+   "erase": [
+    [
+     0.108,
+     0.683,
+     0.147,
+     0.718
+    ],
+    [
+     0.339,
+     0.707,
+     0.364,
+     0.735
+    ],
+    [
+     0.619,
+     0.592,
+     0.632,
+     0.625
+    ],
+    [
+     0.185,
+     0.577,
+     0.199,
+     0.615
+    ],
+    [
+     0.256,
+     0.478,
+     0.275,
+     0.52
+    ],
+    [
+     0.537,
+     0.24,
+     0.552,
+     0.267
+    ],
+    [
+     0.16,
+     0.307,
+     0.172,
+     0.333
+    ],
+    [
+     0.099,
+     0.435,
+     0.113,
+     0.462
+    ],
+    [
+     0.011,
+     0.503,
+     0.024,
+     0.522
+    ],
+    [
+     0.806,
+     0.248,
+     0.851,
+     0.29
+    ],
+    [
+     0.897,
+     0.013,
+     0.921,
+     0.043
+    ],
+    [
+     0.469,
+     0.292,
+     0.484,
+     0.313
+    ],
+    [
+     0.264,
+     0.313,
+     0.279,
+     0.337
+    ],
+    [
+     0.068,
+     0.447,
+     0.086,
+     0.465
+    ],
+    [
+     0.634,
+     0.12,
+     0.644,
+     0.142
+    ],
+    [
+     0.664,
+     0.123,
+     0.674,
+     0.143
+    ],
+    [
+     0.485,
+     0.153,
+     0.494,
+     0.172
+    ]
+   ]
+  },
+  "t4": {
+   "commons": "File:Amman Amphitheater 04.JPG",
+   "author": "Zairon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amman_Amphitheater_04.JPG"
+  },
+  "c1": {
+   "commons": "File:Temple of Hercules, Amman Citadel 43.jpg",
+   "author": "Mohammad hajeer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Hercules,_Amman_Citadel_43.jpg"
+  },
+  "c2": {
+   "commons": "File:Temple of Hercules and Umayyad Palace - Amman citadel.jpg",
+   "author": "AliAbuRas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Hercules_and_Umayyad_Palace_-_Amman_citadel.jpg"
+  },
+  "g1": {
+   "commons": "File:Ain Ghazal statue frontal.jpg",
+   "author": "ALFGRN",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ain_Ghazal_statue_frontal.jpg"
+  },
+  "g2": {
+   "commons": "File:Micah, Ain Ghazal Statue, the British Museum.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Micah,_Ain_Ghazal_Statue,_the_British_Museum.jpg"
+  },
+  "w3": {
+   "commons": "File:Amman BW 0.JPG",
+   "author": "Berthold Werner",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amman_BW_0.JPG"
+  },
+  "w5": {
+   "commons": "File:2015-09-11 Roman Amphitheatre Amman Jordan.jpg",
+   "author": "Gary Bembridge",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-09-11_Roman_Amphitheatre_Amman_Jordan.jpg"
+  },
+  "clip": {
+   "commons": "File:Amman Citadel View P1090414.ogv",
+   "author": "Deror_avi",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel_View_P1090414.ogv"
+  }
+ },
+ "assets": {
+  "theatre_city": {
+   "image": "t1",
+   "method": "full",
+   "crop": [
+    0,
+    0,
+    1,
+    0.92
+   ]
+  },
+  "theatre_air": {
+   "image": "t2",
+   "method": "full"
+  },
+  "theatre_stage": {
+   "image": "t3",
+   "method": "full",
+   "crop": [
+    0,
+    0.1,
+    1,
+    1
+   ]
+  },
+  "theatre_plaza": {
+   "image": "t4",
+   "method": "full"
+  },
+  "city_white": {
+   "image": "w3",
+   "method": "full",
+   "crop": [
+    0,
+    0.55,
+    1,
+    1
+   ]
+  },
+  "city_flag": {
+   "image": "w3",
+   "method": "full",
+   "crop": [
+    0.18,
+    0.3,
+    0.82,
+    0.92
+   ]
+  },
+  "hills": {
+   "image": "w5",
+   "method": "full",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.95
+   ]
+  },
+  "columns_dome": {
+   "image": "c2",
+   "method": "full"
+  },
+  "columns_sky": {
+   "image": "c1",
+   "method": "full"
+  },
+  "columns_cut": {
+   "image": "c1",
+   "method": "sky"
+  },
+  "hercules_cut": {
+   "image": "c2",
+   "method": "rect",
+   "rect": [
+    0.05,
+    0.12,
+    0.95,
+    0.99
+   ]
+  },
+  "statue_face": {
+   "image": "g1",
+   "method": "rect",
+   "rect": [
+    0.03,
+    0.08,
+    0.97,
+    0.995
+   ]
+  },
+  "statue_eyes": {
+   "image": "g1",
+   "method": "full",
+   "crop": [
+    0.18,
+    0.3,
+    0.85,
+    0.6
+   ]
+  },
+  "statue_bm": {
+   "image": "g2",
+   "method": "dark",
+   "level": 55,
+   "crop": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "citadel_clip": {
+   "image": "clip",
+   "method": "clip",
+   "start": 0,
+   "seconds": 3.9
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "key": "clip",
+   "slot": 0,
+   "at": [
+    0.35,
+    0.7,
+    1.05,
+    1.4,
+    1.75,
+    2.05,
+    2.4,
+    2.8,
+    3.15,
+    3.5
+   ],
+   "base": "citadel_clip",
+   "layers": [
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.925,
+     "w": 0.96,
+     "h": 0.07,
+     "color": "accent"
+    },
+    {
+     "type": "rosette",
+     "x": 0.12,
+     "y": 0.14,
+     "s": 0.1,
+     "color": "accent"
+    },
+    {
+     "type": "rosette",
+     "x": 0.88,
+     "y": 0.14,
+     "s": 0.1,
+     "color": "accent"
+    },
+    {
+     "type": "paper",
+     "x": 0.5,
+     "y": 0.22,
+     "w": 0.46,
+     "h": 0.2,
+     "rot": -1
+    },
+    {
+     "type": "headline",
+     "text": "عمّان",
+     "x": 0.5,
+     "y": 0.215,
+     "size": 0.13,
+     "color": "ink"
+    },
+    {
+     "type": "card",
+     "text": "مدينةٌ من حجرٍ أبيض",
+     "x": 0.5,
+     "y": 0.75,
+     "size": 0.066
+    },
+    {
+     "type": "rosette",
+     "x": 0.2,
+     "y": 0.75,
+     "s": 0.07,
+     "color": "deep3"
+    },
+    {
+     "type": "rosette",
+     "x": 0.8,
+     "y": 0.75,
+     "s": 0.07,
+     "color": "deep3"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.075,
+     "w": 0.96,
+     "h": 0.04,
+     "color": "deep3"
+    },
+    {
+     "type": "rosette",
+     "x": 0.5,
+     "y": 0.855,
+     "s": 0.06,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "t0": 3.9,
+   "key": "hills",
+   "slot": 0,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.9,
+    1.15,
+    1.45,
+    1.8,
+    2.05
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "hills"
+    },
+    {
+     "type": "sun",
+     "x": 0.82,
+     "y": 0.3,
+     "s": 0.34
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.47,
+     "y": 0.5,
+     "w": 0.62,
+     "h": 0.55,
+     "rot": -3
+    },
+    {
+     "type": "cloud",
+     "x": 0.17,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.8,
+     "y": 0.62,
+     "w": 0.3,
+     "h": 0.3,
+     "rot": 6
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.09,
+     "w": 0.17,
+     "h": 0.08,
+     "seed": 9
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.93,
+     "w": 0.96,
+     "h": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 6.25,
+   "key": "city",
+   "slot": 0,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.1,
+    1.35,
+    1.6
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_flag"
+    },
+    {
+     "type": "sun",
+     "x": 0.16,
+     "y": 0.26,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.52,
+     "y": 0.46,
+     "w": 0.66,
+     "h": 0.58,
+     "rot": 2
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.24,
+     "y": 0.72,
+     "w": 0.34,
+     "h": 0.24,
+     "rot": -6
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.8,
+     "y": 0.68,
+     "w": 0.3,
+     "h": 0.26,
+     "rot": 7
+    },
+    {
+     "type": "cloud",
+     "x": 0.82,
+     "y": 0.11,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 8.1,
+   "key": "rabbat",
+   "slot": 1,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.8,
+    1.0,
+    0.95,
+    1.5,
+    1.8,
+    2.05
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_white"
+    },
+    {
+     "type": "sun",
+     "x": 0.18,
+     "y": 0.24,
+     "s": 0.28
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.52,
+     "y": 0.5,
+     "w": 0.62,
+     "h": 0.44,
+     "rot": -3
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.23,
+     "y": 0.3,
+     "w": 0.3,
+     "h": 0.26,
+     "rot": 7
+    },
+    {
+     "type": "cloud",
+     "x": 0.8,
+     "y": 0.13,
+     "w": 0.26,
+     "h": 0.12,
+     "seed": 31
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.8,
+     "y": 0.36,
+     "w": 0.28,
+     "h": 0.24,
+     "rot": 5
+    },
+    {
+     "type": "card",
+     "text": "ربّة عمّون",
+     "x": 0.5,
+     "y": 0.76,
+     "size": 0.085
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    },
+    {
+     "type": "palm",
+     "x": 0.09,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    }
+   ]
+  },
+  {
+   "t0": 10.5,
+   "key": "years",
+   "slot": 1,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.85,
+    1.1,
+    1.35,
+    1.7,
+    2.0,
+    2.3
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "hills"
+    },
+    {
+     "type": "sun",
+     "x": 0.8,
+     "y": 0.24,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_air",
+     "x": 0.45,
+     "y": 0.5,
+     "w": 0.6,
+     "h": 0.54,
+     "rot": -2
+    },
+    {
+     "type": "photo",
+     "asset": "columns_sky",
+     "x": 0.82,
+     "y": 0.55,
+     "w": 0.26,
+     "h": 0.44,
+     "rot": 5
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.94,
+     "w": 0.98,
+     "h": 0.2
+    },
+    {
+     "type": "cloud",
+     "x": 0.15,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "rosette",
+     "x": 0.12,
+     "y": 0.3,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "photo",
+     "asset": "statue_eyes",
+     "x": 0.18,
+     "y": 0.68,
+     "w": 0.26,
+     "h": 0.22,
+     "rot": -7
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 12.9,
+   "key": "ghazal",
+   "slot": 2,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.1,
+    1.0,
+    1.6,
+    1.9,
+    2.2
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "statue_face"
+    },
+    {
+     "type": "sun",
+     "x": 0.8,
+     "y": 0.3,
+     "s": 0.38
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.4,
+     "y": 0.54,
+     "h": 0.8,
+     "w": 0.46,
+     "rot": 0
+    },
+    {
+     "type": "cut",
+     "asset": "statue_bm",
+     "x": 0.79,
+     "y": 0.55,
+     "h": 0.7,
+     "w": 0.24,
+     "rot": 4
+    },
+    {
+     "type": "paper",
+     "x": 0.17,
+     "y": 0.72,
+     "w": 0.22,
+     "h": 0.16,
+     "rot": -8
+    },
+    {
+     "type": "rosette",
+     "x": 0.16,
+     "y": 0.72,
+     "s": 0.09,
+     "color": "gold"
+    },
+    {
+     "type": "card",
+     "text": "عين غزال",
+     "x": 0.55,
+     "y": 0.87,
+     "size": 0.085
+    },
+    {
+     "type": "cloud",
+     "x": 0.14,
+     "y": 0.13,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.05,
+     "color": "accent"
+    },
+    {
+     "type": "confetti"
+    }
+   ]
+  },
+  {
+   "t0": 15.45,
+   "key": "plaster",
+   "slot": 2,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.0,
+    1.45,
+    1.75,
+    2.0
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "statue_eyes"
+    },
+    {
+     "type": "sun",
+     "x": 0.2,
+     "y": 0.28,
+     "s": 0.3
+    },
+    {
+     "type": "cut",
+     "asset": "statue_bm",
+     "x": 0.34,
+     "y": 0.54,
+     "h": 0.82,
+     "w": 0.34,
+     "rot": -2
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.72,
+     "y": 0.44,
+     "h": 0.56,
+     "w": 0.34,
+     "rot": 4
+    },
+    {
+     "type": "photo",
+     "asset": "statue_eyes",
+     "x": 0.7,
+     "y": 0.79,
+     "w": 0.36,
+     "h": 0.2,
+     "rot": -5
+    },
+    {
+     "type": "rosette",
+     "x": 0.9,
+     "y": 0.14,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 17.7,
+   "key": "faces",
+   "slot": 2,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.75,
+    1.0,
+    1.35,
+    1.65,
+    1.85
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "statue_face"
+    },
+    {
+     "type": "sun",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.6
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.27,
+     "y": 0.55,
+     "h": 0.76,
+     "w": 0.36,
+     "rot": -4
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.73,
+     "y": 0.55,
+     "h": 0.76,
+     "w": 0.36,
+     "rot": 4
+    },
+    {
+     "type": "cut",
+     "asset": "statue_bm",
+     "x": 0.5,
+     "y": 0.56,
+     "h": 0.84,
+     "w": 0.26,
+     "rot": 0
+    },
+    {
+     "type": "rosette",
+     "x": 0.1,
+     "y": 0.14,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "rosette",
+     "x": 0.9,
+     "y": 0.14,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 19.7,
+   "key": "eyes",
+   "slot": 2,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.85,
+    1.1,
+    1.35,
+    1.6
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "statue_eyes"
+    },
+    {
+     "type": "sun",
+     "x": 0.82,
+     "y": 0.22,
+     "s": 0.26
+    },
+    {
+     "type": "photo",
+     "asset": "statue_eyes",
+     "x": 0.5,
+     "y": 0.48,
+     "w": 0.78,
+     "h": 0.6,
+     "rot": -1
+    },
+    {
+     "type": "rosette",
+     "x": 0.1,
+     "y": 0.82,
+     "s": 0.1,
+     "color": "gold"
+    },
+    {
+     "type": "paper",
+     "x": 0.86,
+     "y": 0.8,
+     "w": 0.18,
+     "h": 0.15,
+     "rot": 9
+    },
+    {
+     "type": "cut",
+     "asset": "statue_bm",
+     "x": 0.88,
+     "y": 0.64,
+     "h": 0.54,
+     "w": 0.18,
+     "rot": 6
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.7,
+   "key": "phila",
+   "slot": 3,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.8,
+    1.0,
+    0.95,
+    1.5,
+    1.8,
+    2.05
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "theatre_air"
+    },
+    {
+     "type": "sun",
+     "x": 0.2,
+     "y": 0.26,
+     "s": 0.26
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_air",
+     "x": 0.48,
+     "y": 0.54,
+     "w": 0.6,
+     "h": 0.46,
+     "rot": 3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_stage",
+     "x": 0.8,
+     "y": 0.36,
+     "w": 0.28,
+     "h": 0.24,
+     "rot": -7
+    },
+    {
+     "type": "strip",
+     "asset": "hills",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.2
+    },
+    {
+     "type": "cloud",
+     "x": 0.82,
+     "y": 0.11,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "headline",
+     "text": "فيلادلفيا",
+     "x": 0.4,
+     "y": 0.17,
+     "size": 0.13
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.19,
+     "y": 0.7,
+     "w": 0.26,
+     "h": 0.22,
+     "rot": -4
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.92,
+     "h": 0.05,
+     "color": "accent"
+    },
+    {
+     "type": "confetti"
+    }
+   ]
+  },
+  {
+   "t0": 24.2,
+   "key": "heart",
+   "slot": 3,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.9,
+    1.15,
+    1.4,
+    1.85,
+    2.15,
+    2.35
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "theatre_city"
+    },
+    {
+     "type": "sun",
+     "x": 0.84,
+     "y": 0.24,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.5,
+     "y": 0.45,
+     "w": 0.7,
+     "h": 0.58,
+     "rot": -2
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.26,
+     "y": 0.76,
+     "w": 0.34,
+     "h": 0.24,
+     "rot": 5
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_stage",
+     "x": 0.76,
+     "y": 0.75,
+     "w": 0.34,
+     "h": 0.24,
+     "rot": -5
+    },
+    {
+     "type": "cloud",
+     "x": 0.16,
+     "y": 0.11,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "palm",
+     "x": 0.07,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "palm",
+     "x": 0.94,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 26.9,
+   "key": "seats",
+   "slot": 4,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.75,
+    0.9,
+    1.25,
+    1.6,
+    1.85
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "theatre_stage"
+    },
+    {
+     "type": "sun",
+     "x": 0.16,
+     "y": 0.3,
+     "s": 0.28
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_stage",
+     "x": 0.5,
+     "y": 0.53,
+     "w": 0.66,
+     "h": 0.52,
+     "rot": 2
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.82,
+     "y": 0.72,
+     "w": 0.28,
+     "h": 0.22,
+     "rot": -6
+    },
+    {
+     "type": "cloud",
+     "x": 0.84,
+     "y": 0.1,
+     "w": 0.2,
+     "h": 0.1,
+     "seed": 61
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 1.0,
+     "h": 0.18
+    },
+    {
+     "type": "card",
+     "text": "ستة آلاف مقعد",
+     "x": 0.44,
+     "y": 0.16,
+     "size": 0.085
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.05,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 29.1,
+   "key": "shade",
+   "slot": 4,
+   "at": [
+    0.0,
+    0.0,
+    0.25,
+    0.45,
+    0.7,
+    0.95,
+    1.2,
+    1.45,
+    1.8
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "theatre_plaza"
+    },
+    {
+     "type": "sun",
+     "x": 0.78,
+     "y": 0.22,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.44,
+     "y": 0.52,
+     "w": 0.64,
+     "h": 0.54,
+     "rot": -3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_stage",
+     "x": 0.82,
+     "y": 0.56,
+     "w": 0.28,
+     "h": 0.38,
+     "rot": 5
+    },
+    {
+     "type": "cloud",
+     "x": 0.2,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.08,
+     "w": 0.18,
+     "h": 0.09,
+     "seed": 8
+    },
+    {
+     "type": "palm",
+     "x": 0.08,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 31.2,
+   "key": "qalaa",
+   "slot": 5,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.05
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "columns_dome"
+    },
+    {
+     "type": "sun",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.24
+    },
+    {
+     "type": "cut",
+     "asset": "columns_cut",
+     "x": 0.4,
+     "y": 0.58,
+     "h": 0.8,
+     "w": 0.46,
+     "rot": 0
+    },
+    {
+     "type": "photo",
+     "asset": "columns_dome",
+     "x": 0.77,
+     "y": 0.55,
+     "w": 0.26,
+     "h": 0.62,
+     "rot": 3
+    },
+    {
+     "type": "card",
+     "text": "القلعة",
+     "x": 0.55,
+     "y": 0.15,
+     "size": 0.095
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.945,
+     "w": 0.92,
+     "h": 0.055,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 32.7,
+   "key": "hercules",
+   "slot": 5,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.8,
+    1.0,
+    1.15,
+    1.55,
+    1.75
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "columns_sky"
+    },
+    {
+     "type": "sun",
+     "x": 0.66,
+     "y": 0.38,
+     "s": 0.52
+    },
+    {
+     "type": "cut",
+     "asset": "columns_cut",
+     "x": 0.5,
+     "y": 0.53,
+     "h": 0.86,
+     "w": 0.56,
+     "rot": 0
+    },
+    {
+     "type": "photo",
+     "asset": "columns_dome",
+     "x": 0.16,
+     "y": 0.55,
+     "w": 0.22,
+     "h": 0.52,
+     "rot": -4
+    },
+    {
+     "type": "photo",
+     "asset": "columns_sky",
+     "x": 0.85,
+     "y": 0.55,
+     "w": 0.22,
+     "h": 0.52,
+     "rot": 4
+    },
+    {
+     "type": "cloud",
+     "x": 0.2,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.82,
+     "y": 0.14,
+     "w": 0.24,
+     "h": 0.11,
+     "seed": 71
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 34.7,
+   "key": "centuries",
+   "slot": 5,
+   "at": [
+    0.0,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.05,
+    1.4,
+    1.6
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "columns_sky"
+    },
+    {
+     "type": "sun",
+     "x": 0.82,
+     "y": 0.26,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "columns_sky",
+     "x": 0.32,
+     "y": 0.5,
+     "w": 0.4,
+     "h": 0.7,
+     "rot": -3
+    },
+    {
+     "type": "cut",
+     "asset": "hercules_cut",
+     "x": 0.72,
+     "y": 0.54,
+     "h": 0.74,
+     "w": 0.4,
+     "rot": 0
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.18
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.05,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 36.5,
+   "key": "umayyad",
+   "slot": 5,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.8,
+    1.0,
+    1.15,
+    1.5,
+    1.75
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "columns_dome"
+    },
+    {
+     "type": "sun",
+     "x": 0.18,
+     "y": 0.26,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "columns_dome",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.38,
+     "h": 0.74,
+     "rot": 1
+    },
+    {
+     "type": "photo",
+     "asset": "columns_sky",
+     "x": 0.18,
+     "y": 0.62,
+     "w": 0.24,
+     "h": 0.42,
+     "rot": -6
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_air",
+     "x": 0.82,
+     "y": 0.64,
+     "w": 0.28,
+     "h": 0.3,
+     "rot": 6
+    },
+    {
+     "type": "cloud",
+     "x": 0.8,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "rosette",
+     "x": 0.12,
+     "y": 0.14,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 38.5,
+   "key": "memory",
+   "slot": 9,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.75,
+    1.05,
+    2.1,
+    1.3,
+    1.6,
+    1.85
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_flag"
+    },
+    {
+     "type": "sun",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.56
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.2,
+     "y": 0.52,
+     "h": 0.66,
+     "w": 0.3,
+     "rot": -6
+    },
+    {
+     "type": "photo",
+     "asset": "columns_dome",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.26,
+     "h": 0.62,
+     "rot": 0
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.8,
+     "y": 0.52,
+     "w": 0.32,
+     "h": 0.36,
+     "rot": 5
+    },
+    {
+     "type": "rosette",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 0.09,
+     "color": "gold"
+    },
+    {
+     "type": "cloud",
+     "x": 0.16,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 40.9,
+   "key": "y1921",
+   "slot": 10,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.55,
+    0.6,
+    0.85,
+    1.1,
+    1.35,
+    1.65,
+    1.9
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_white"
+    },
+    {
+     "type": "sun",
+     "x": 0.8,
+     "y": 0.62,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.34,
+     "y": 0.55,
+     "w": 0.5,
+     "h": 0.46,
+     "rot": -4
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.78,
+     "y": 0.46,
+     "w": 0.34,
+     "h": 0.3,
+     "rot": 6
+    },
+    {
+     "type": "cloud",
+     "x": 0.18,
+     "y": 0.3,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "paper",
+     "x": 0.5,
+     "y": 0.18,
+     "w": 0.44,
+     "h": 0.22,
+     "rot": 1
+    },
+    {
+     "type": "card",
+     "text": "١٩٢١",
+     "x": 0.5,
+     "y": 0.18,
+     "size": 0.12
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.96,
+     "w": 0.96,
+     "h": 0.16
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.955,
+     "w": 0.96,
+     "h": 0.045,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 43.2,
+   "key": "capital",
+   "slot": 10,
+   "at": [
+    0.0,
+    0.0,
+    0.25,
+    0.45,
+    0.7,
+    0.95,
+    1.2
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_flag"
+    },
+    {
+     "type": "sun",
+     "x": 0.14,
+     "y": 0.26,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.52,
+     "y": 0.48,
+     "w": 0.74,
+     "h": 0.64,
+     "rot": 1
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.2,
+     "y": 0.74,
+     "w": 0.28,
+     "h": 0.22,
+     "rot": -6
+    },
+    {
+     "type": "cloud",
+     "x": 0.84,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 44.9,
+   "key": "seven",
+   "slot": 7,
+   "at": [
+    0.0,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.3,
+    1.65
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "hills"
+    },
+    {
+     "type": "sun",
+     "x": 0.8,
+     "y": 0.22,
+     "s": 0.26
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.7,
+     "h": 0.5,
+     "rot": -2
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 1.0,
+     "h": 0.28
+    },
+    {
+     "type": "cloud",
+     "x": 0.16,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "palm",
+     "x": 0.08,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.945,
+     "w": 0.96,
+     "h": 0.055,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 46.8,
+   "key": "spread",
+   "slot": 6,
+   "at": [
+    0.0,
+    0.0,
+    0.35,
+    0.65,
+    0.95,
+    1.2,
+    1.45
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_white"
+    },
+    {
+     "type": "sun",
+     "x": 0.18,
+     "y": 0.24,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.82,
+     "h": 0.48,
+     "rot": 2
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.78,
+     "y": 0.24,
+     "w": 0.3,
+     "h": 0.26,
+     "rot": 6
+    },
+    {
+     "type": "cloud",
+     "x": 0.46,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 48.6,
+   "key": "more",
+   "slot": 6,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.05,
+    1.3,
+    1.7,
+    2.05,
+    2.35
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "theatre_city"
+    },
+    {
+     "type": "sun",
+     "x": 0.84,
+     "y": 0.24,
+     "s": 0.3
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_city",
+     "x": 0.3,
+     "y": 0.38,
+     "w": 0.42,
+     "h": 0.38,
+     "rot": -4
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.72,
+     "y": 0.4,
+     "w": 0.4,
+     "h": 0.34,
+     "rot": 4
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_air",
+     "x": 0.3,
+     "y": 0.74,
+     "w": 0.38,
+     "h": 0.3,
+     "rot": 3
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.72,
+     "y": 0.74,
+     "w": 0.38,
+     "h": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.09,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "rosette",
+     "x": 0.51,
+     "y": 0.56,
+     "s": 0.11,
+     "color": "gold"
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.05,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 51.2,
+   "key": "mountains",
+   "slot": 7,
+   "at": [
+    0.0,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.6,
+    1.9
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "hills"
+    },
+    {
+     "type": "sun",
+     "x": 0.22,
+     "y": 0.28,
+     "s": 0.34
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.52,
+     "y": 0.46,
+     "w": 0.74,
+     "h": 0.58,
+     "rot": 2
+    },
+    {
+     "type": "cloud",
+     "x": 0.82,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.14,
+     "y": 0.1,
+     "w": 0.18,
+     "h": 0.09,
+     "seed": 12
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.94,
+     "w": 0.98,
+     "h": 0.2
+    },
+    {
+     "type": "palm",
+     "x": 0.93,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 0.95,
+     "h": 0.065,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 53.6,
+   "key": "white",
+   "slot": 6,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.9,
+    1.15,
+    1.4,
+    1.75,
+    2.1,
+    2.45,
+    2.8
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_white"
+    },
+    {
+     "type": "sun",
+     "x": 0.8,
+     "y": 0.24,
+     "s": 0.34
+    },
+    {
+     "type": "strip",
+     "asset": "city_white",
+     "x": 0.5,
+     "y": 0.92,
+     "w": 1.0,
+     "h": 0.34
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.4,
+     "y": 0.4,
+     "w": 0.52,
+     "h": 0.42,
+     "rot": -3
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.8,
+     "y": 0.44,
+     "w": 0.3,
+     "h": 0.3,
+     "rot": 5
+    },
+    {
+     "type": "cloud",
+     "x": 0.16,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.55,
+     "y": 0.08,
+     "w": 0.18,
+     "h": 0.09,
+     "seed": 8
+    },
+    {
+     "type": "rosette",
+     "x": 0.1,
+     "y": 0.34,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "palm",
+     "x": 0.06,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.945,
+     "w": 0.96,
+     "h": 0.055,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 56.7,
+   "key": "climb",
+   "slot": 8,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    1.1,
+    1.55,
+    1.95,
+    2.2,
+    2.5,
+    2.8,
+    3.1
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "hills"
+    },
+    {
+     "type": "sun",
+     "x": 0.84,
+     "y": 0.2,
+     "s": 0.26
+    },
+    {
+     "type": "photo",
+     "asset": "city_white",
+     "x": 0.22,
+     "y": 0.74,
+     "w": 0.36,
+     "h": 0.26,
+     "rot": -4
+    },
+    {
+     "type": "photo",
+     "asset": "hills",
+     "x": 0.48,
+     "y": 0.56,
+     "w": 0.36,
+     "h": 0.3,
+     "rot": 2
+    },
+    {
+     "type": "photo",
+     "asset": "city_flag",
+     "x": 0.74,
+     "y": 0.38,
+     "w": 0.36,
+     "h": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "cloud",
+     "x": 0.2,
+     "y": 0.14,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.52,
+     "y": 0.1,
+     "w": 0.18,
+     "h": 0.09,
+     "seed": 21
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_air",
+     "x": 0.8,
+     "y": 0.75,
+     "w": 0.28,
+     "h": 0.22,
+     "rot": 6
+    },
+    {
+     "type": "rosette",
+     "x": 0.12,
+     "y": 0.4,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "palm",
+     "x": 0.95,
+     "y": 0.93,
+     "s": 0.2
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.95,
+     "w": 0.96,
+     "h": 0.05,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 60.05,
+   "key": "amman",
+   "slot": 11,
+   "at": [
+    0.0,
+    0.0,
+    0.3,
+    0.6,
+    0.25,
+    0.6,
+    1.0,
+    1.35,
+    1.7,
+    2.05,
+    2.4,
+    2.75,
+    3.1,
+    3.45,
+    3.8
+   ],
+   "layers": [
+    {
+     "type": "backdrop",
+     "asset": "city_flag"
+    },
+    {
+     "type": "sun",
+     "x": 0.5,
+     "y": 0.56,
+     "s": 0.62
+    },
+    {
+     "type": "photo",
+     "asset": "theatre_plaza",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.58,
+     "h": 0.44,
+     "rot": 0
+    },
+    {
+     "type": "strip",
+     "asset": "hills",
+     "x": 0.5,
+     "y": 0.99,
+     "w": 1.0,
+     "h": 0.22
+    },
+    {
+     "type": "headline",
+     "text": "عمّان",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 0.15
+    },
+    {
+     "type": "paper",
+     "x": 0.5,
+     "y": 0.79,
+     "w": 0.56,
+     "h": 0.14,
+     "rot": 0
+    },
+    {
+     "type": "card",
+     "text": "مدينةٌ من حجرٍ أبيض",
+     "x": 0.5,
+     "y": 0.79,
+     "size": 0.064
+    },
+    {
+     "type": "photo",
+     "asset": "columns_dome",
+     "x": 0.13,
+     "y": 0.5,
+     "w": 0.17,
+     "h": 0.5,
+     "rot": -6
+    },
+    {
+     "type": "cut",
+     "asset": "statue_face",
+     "x": 0.86,
+     "y": 0.5,
+     "h": 0.52,
+     "w": 0.22,
+     "rot": 6
+    },
+    {
+     "type": "cloud",
+     "x": 0.16,
+     "y": 0.11,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 3
+    },
+    {
+     "type": "cloud",
+     "x": 0.84,
+     "y": 0.11,
+     "w": 0.22,
+     "h": 0.11,
+     "seed": 44
+    },
+    {
+     "type": "rosette",
+     "x": 0.22,
+     "y": 0.17,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "rosette",
+     "x": 0.78,
+     "y": 0.17,
+     "s": 0.08,
+     "color": "accent"
+    },
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "band",
+     "x": 0.5,
+     "y": 0.94,
+     "w": 0.96,
+     "h": 0.055,
+     "color": "accent"
+    }
+   ]
+  }
+ ],
+ "text_record": {
+  "kind": "own",
+  "by": "the page owner, المستقبل الرقمي"
+ }
+}

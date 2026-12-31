@@ -1,0 +1,20 @@
+[
+ {
+  "id": "s01",
+  "name": "Wikipedia, «Amman»",
+  "url": "https://en.wikipedia.org/wiki/Amman",
+  "read": "2026-12-31"
+ },
+ {
+  "id": "s02",
+  "name": "Wikipedia, «Roman Theatre (Amman)»",
+  "url": "https://en.wikipedia.org/wiki/Roman_Theatre_(Amman)",
+  "read": "2026-12-31"
+ },
+ {
+  "id": "s03",
+  "name": "Wikipedia, «Amman Citadel»",
+  "url": "https://en.wikipedia.org/wiki/Amman_Citadel",
+  "read": "2026-12-31"
+ }
+]
