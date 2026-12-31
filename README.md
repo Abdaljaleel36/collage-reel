@@ -6,7 +6,7 @@
 
 صاحب المهارة: المستقبل الرقمي، على GitHub باسم Abdaljaleel36.
 
-الإصدار 1.2، 31 ديسمبر 2026: لا سطر اعتمادات على الشاشة، والاعتماد يُلصق في وصف المنشور؛ سؤال واحد عن الصوت بطريقين، وتعليق ElevenLabs يختار له Claude الصوت بحسب مزاج الريل؛ ويخرج النص كاملاً وملف SRT مع كل تشغيل.
+الإصدار 1.3، 31 ديسمبر 2026: تسألك المهارة ثلاثة أسئلة أول ما تبدأ، ولكل سؤال اقتراح جاهز: اللوحة اللونية (المقترح `classic`، و`teal-studio` لشكل ريل عمّان)، ونص التذييل (اسم الصفحة والسطر التعريفي)، والصوت (تعليقك أو ElevenLabs أو صامت) — قبل أي بحث أو بناء.
 
 ## معاينة
 
@@ -53,11 +53,13 @@ python3 scripts/doctor.py
 5. **الخطة المجانية:** لا توجد قائمة مواقع مسموحة تُعدَّل، فالطريق أن تلصق في المحادثة الصور والنص أو المصادر التي تريد العمل منها، وتبني المهارة من المرفقات وحدها دون أي إعداد. الجودة تعتمد على ما تلصقه.
 6. بعد التثبيت اكتب «/» واختر `collage-reel`، أو قل «اعمل لي ريل كولاج عن …». في أول تشغيل اطلب «شغّل doctor» ليتأكد من ffmpeg والمكتبات.
 
+أول ما تعطيه الموضوع، تسألك ثلاثة أسئلة في رسالة واحدة، ولكل واحد اقتراح تجاوب عليه بكلمة: اللوحة، ونص التذييل، والصوت.
+
 ### الصوت: سؤال واحد، وطريقان
 
 المهارة لا تختلق صوتاً من العدم، ولا تقلّد صوت إنسان حقيقي. الكلمات على الشاشة، والصوت إمّا تسجيلك أنت، وإمّا تعليق تولّده المهارة عبر ElevenLabs بصوت جاهز من المكتبة.
 
-عند خطوة الصوت تسألك مرة واحدة: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
+هذا ثالث الأسئلة الثلاثة في البداية: إن جاوبت عليه هناك ما بينسأل مرة ثانية، وإن تركته مفتوحاً تسألك مرة واحدة عند خطوة الصوت: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
 
 **الطريق الأول: عندك تعليق جاهز.** ضع الملفات في مجلد `voice` وأخبر المهارة، فتركّبها على السطور وتعيد ضبط التوقيت على طول الصوت.
 
@@ -151,7 +153,7 @@ A Claude Code skill that makes a 9:16 (1080×1920) reel in the style of the Amma
 
 Author: المستقبل الرقمي, GitHub `Abdaljaleel36`.
 
-Version 1.2, 31 December 2026: no attribution line on screen, the credits go in the post caption; one question about the sound with two paths, and Claude picks the ElevenLabs voice for the reel's mood; the narration text and an SRT come out with every run.
+Version 1.3, 31 December 2026: the skill opens with three questions, each with a ready suggestion: the palette (`classic` by default, `teal-studio` for the Amman look), the footer text (page name and tagline), and the sound (your recording, ElevenLabs, or silent) — before any research or building.
 
 ## Preview
 
@@ -183,11 +185,13 @@ The skill runs in the Claude app as well as in Claude Code.
 5. **Free plan:** there is no allowed-sites list to edit, so paste the pictures and the text or sources you want into the chat, and the skill builds from those attachments alone with no setting. Quality depends on what you paste.
 6. After installing, type "/" and pick `collage-reel`, or just say "make a collage reel about …". On the first run, ask it to run doctor to confirm ffmpeg and the packages.
 
+Once you give it a topic it asks three questions in one message, each with a suggestion you can answer with one word: the palette, the footer text, and the sound.
+
 ### Sound: one question, two paths
 
 The skill never invents a voice from nothing, and never imitates a real person. The words are on screen; the sound is either your own recording, or narration the skill generates through ElevenLabs with a stock voice.
 
-At the audio step it asks you once: "do you have a ready recording, or do you want to connect ElevenLabs?"
+That is the third of the three opening questions: answered there, it is never asked again; left open, it asks once at the audio step: "do you have a ready recording, or do you want to connect ElevenLabs?"
 
 **Path one: you have a recording.** Put the files in the `voice` folder and tell the skill; it places them on the lines and re-times the reel to the real audio.
 

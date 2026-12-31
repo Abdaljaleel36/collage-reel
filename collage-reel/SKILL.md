@@ -1,6 +1,7 @@
 ---
 name: collage-reel
-description: Collage Reel - from one topic (a country, city, person, or a short history or documentary subject) build a vertical 1080x1920 Arabic reel in a newspaper-and-collage editing-studio frame. The text is whichever the user asks for - a poem, documentary narration, or plain information - with every fact and quotation tied to a saved source and every picture licensed and credited; each run writes SOURCES and CREDITS files. Selectable colour palettes, same layout. Music only by default; the user may add their own voice. Use when the user gives a topic and wants a "collage reel", "ريل كولاج", or a reel "like the Amman reel", with or without their own images, text or recordings. Renders from code with Python and ffmpeg; no video or image model.
+description: Collage Reel - from one topic (a country, city, person, or a short history or documentary subject) build a vertical 1080x1920 Arabic reel in a newspaper-and-collage editing-studio frame. The text is whichever the user asks for - a poem, documentary narration, or plain information - with every fact and quotation tied to a saved source and every picture licensed and credited; each run writes SOURCES and CREDITS files. Selectable colour palettes, same layout; it opens by asking three short questions, each with a
+suggestion (palette, footer text, sound). Music only by default; the user may add their own voice. Use when the user gives a topic and wants a "collage reel", "ريل كولاج", or a reel "like the Amman reel", with or without their own images, text or recordings. Renders from code with Python and ffmpeg; no video or image model.
 ---
 
 # Collage Reel
@@ -54,8 +55,21 @@ python3 $SKILL/scripts/doctor.py             # must show no MISSING
 In the Claude app (not Claude Code), see README "Install in the Claude app": five source
 domains must be allowed under Settings, or the user pastes the pictures and sources into the chat.
 For each reel: `python3 $SKILL/scripts/new_project.py $P`.
-Do not ask a list of questions first. Ask only for what blocks you (for example, which meaning of
-an ambiguous name). Page name, voice and music are optional: use them if the user gave them.
+
+### Ask these three first
+Before the first build, ask in one short message, each with a suggestion so the user can answer with
+one word. Take whatever the user already gave and ask only the rest. Never ask them again mid-run.
+1. **Palette** — suggest the one that suits the subject and say in a line why: `classic` (aged cream
+   and burnt orange) by default, or `teal-studio` when the user wants the look of the Amman reel. The
+   others are in "Choose the palette" below.
+2. **Footer text** — the page name and the tagline for the channel band (`brand.name`,
+   `brand.tagline`). If the user has a page from an earlier reel, suggest that same name and tagline,
+   unchanged, and use it unless they say otherwise.
+3. **Sound** — «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»: their own recording, ElevenLabs
+   narration, or silent. Both paths are under "Sound" at the end.
+
+These three are asked up front. Everything else is asked when its step arrives, and only what blocks
+you (for example, which meaning of an ambiguous name, or the kind of text if the user did not say).
 
 ### 1. Identify the topic
 ```bash
@@ -150,7 +164,8 @@ fonts, cards, motion and page name stay as they are. Ask which palette the page'
 "palette": {"from": "classic", "to": "ink-amber", "mix": 0.33}
 ```
 then 0.67 on a later reel, then `"ink-amber"`. Choose the direction that suits the subject, say in
-one line what it says, and show stills before the full build. A user's explicit choice wins.
+one line what it says, and show stills before the full build. The answer to the opening palette
+question wins over all of this: apply it and do not ask again.
 
 ### 4. Cut out the subjects
 Add `assets` entries to `reel.json` (`references/images.md`), then:
@@ -202,7 +217,8 @@ The skill never invents a voice out of nothing, and never imitates a real person
 screen; the sound is either the user's own recording, or narration the skill generates through
 ElevenLabs with a stock voice.
 
-At the audio step ask one short question, once: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
+This is the third of the three questions asked at the start. If the user already answered it, use that
+answer and do not ask again. If they left it open, ask once at the audio step: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
 
 **Path 1, they have a recording.** Put the files in `$P/voice`, set `lines[].voice`, delete every
 `lines[].at`, `duration` and `scenes`, then repeat steps 5-7. Their own track goes in `music.file`

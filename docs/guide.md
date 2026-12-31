@@ -22,11 +22,11 @@
 
 اكتب «/» واختر `collage-reel`، أو قل «اعمل لي ريل كولاج عن إربد». أول مرة اطلب «شغّل doctor» ليتأكد من ffmpeg والمكتبات.
 
-المهارة تسألك سؤالين فقط: نوع النص إن لم تحدده (قصيدة، تعليق وثائقي، أم معلومات)، والمعنى المقصود إن كان الاسم ملتبساً.
+المهارة تسألك أول ما تبدأ ثلاثة أسئلة في رسالة واحدة، ولكل منها اقتراح تجاوب عليه بكلمة: اللوحة اللونية (المقترح `classic`، و`teal-studio` لشكل ريل عمّان)، ونص التذييل (اسم الصفحة والسطر التعريفي)، والصوت (تعليقك أو ElevenLabs أو صامت). بعدها ما تسألك إلا نوع النص إن لم تحدده (قصيدة، تعليق وثائقي، أم معلومات)، والمعنى المقصود إن كان الاسم ملتبساً.
 
 ## ٤. الصوت: سؤال واحد وطريقان
 
-قبل البناء تسألك: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
+هذا ثالث الأسئلة الثلاثة في البداية: إن جاوبت عليه هناك ما بينسأل مرة ثانية، وإن تركته مفتوحاً تسألك مرة واحدة قبل البناء: «عندك تعليق جاهز ولا بدك تربط إليفن لابس؟»
 
 ### الطريق الأول: عندك تعليق جاهز
 
@@ -89,11 +89,11 @@ The field takes the domain alone. The first four cover the subject, the text, th
 
 Type "/" and pick `collage-reel`, or just say "make a collage reel about Irbid". On the first run ask it to run doctor, which checks ffmpeg and the packages.
 
-The skill asks two things only: the kind of text if you did not say (poem, documentary narration, or plain information), and which meaning you want if the name is ambiguous.
+The skill opens with three questions in one message, each with a suggestion you can answer with one word: the palette (`classic` by default, `teal-studio` for the Amman look), the footer text (page name and tagline), and the sound (your recording, ElevenLabs, or silent). After that it asks only the kind of text if you did not say (poem, documentary narration, or plain information), and which meaning you want if the name is ambiguous.
 
 ## 4. Sound: one question, two paths
 
-Before building it asks: "do you have a ready recording, or do you want to connect ElevenLabs?"
+That is the third of the three opening questions: answered there, it is never asked again; left open, it asks once before building: "do you have a ready recording, or do you want to connect ElevenLabs?"
 
 ### Path one: you have a recording
 
