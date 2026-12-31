@@ -53,6 +53,12 @@ python3 scripts/doctor.py
 5. **الخطة المجانية:** لا توجد قائمة مواقع مسموحة تُعدَّل، فالطريق أن تلصق في المحادثة الصور والنص أو المصادر التي تريد العمل منها، وتبني المهارة من المرفقات وحدها دون أي إعداد. الجودة تعتمد على ما تلصقه.
 6. بعد التثبيت اكتب «/» واختر `collage-reel`، أو قل «اعمل لي ريل كولاج عن …». في أول تشغيل اطلب «شغّل doctor» ليتأكد من ffmpeg والمكتبات.
 
+### الصوت: الفيديو يخرج بلا كلام
+
+المهارة لا تصنع صوتاً بشرياً: لا تحويل نصّ إلى كلام، ولا تقليد صوت. الريل يخرج بلا تعليق صوتي، ومعه موسيقى مركّبة فقط، والكلمات على الشاشة.
+
+الصوت صوتك أنت: سجّل التعليق وأضفه، أو وصّل ElevenLabs في حسابك ليُولَّد التعليق ويُركَّب على الملف. وإن لم يكن أيٌّ منهما، أرسل الملف إلى من يسجّل التعليق ليضيفه بعدها. لا تنتظر صوتاً في الملف من نفسه.
+
 
 ## ما يجب تثبيته
 
@@ -166,6 +172,12 @@ The skill runs in the Claude app as well as in Claude Code.
    The field takes the domain alone, with no `https://` and no path. The first resolves the subject, the second gives the text, the third the poetry, the fourth the picture pages and their licences, the fifth the picture files themselves.
 5. **Free plan:** there is no allowed-sites list to edit, so paste the pictures and the text or sources you want into the chat, and the skill builds from those attachments alone with no setting. Quality depends on what you paste.
 6. After installing, type "/" and pick `collage-reel`, or just say "make a collage reel about …". On the first run, ask it to run doctor to confirm ffmpeg and the packages.
+
+### Sound: the video comes out silent
+
+The skill makes no human voice: no text-to-speech, no imitation. The reel comes out with no voiceover, carrying only the synthesised bed, with the words on screen.
+
+The voice is yours to add: record the narration and put it in, or connect ElevenLabs to your account so the narration is generated and mixed in. If neither, send the file to whoever records the voiceover and they add it afterwards. Do not expect speech inside the file.
 
 ## You need
 
